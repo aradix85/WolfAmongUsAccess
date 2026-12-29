@@ -1,0 +1,312 @@
+# What is asked of the game by name, for the checker (selene). After an update of the game: does it still have all of it?
+base: lua51 # this build of selene does not know 5.2; what is used of it stands below
+name: game
+globals:
+  _currentDirectory:
+    any: true
+  Action_GetActiveActions:
+    any: true
+  AgentFind:
+    any: true
+  AgentGetChildren:
+    any: true
+  AgentGetForwardVec:
+    any: true
+  AgentGetLogicalScreenPos:
+    any: true
+  AgentGetName:
+    any: true
+  AgentGetProperties:
+    any: true
+  AgentGetProperty:
+    any: true
+  AgentGetWorldPos:
+    any: true
+  AgentIsHidden:
+    any: true
+  AgentLocalToWorld:
+    any: true
+  AgentSetWorldPos:
+    any: true
+  AgentWorldToLocal:
+    any: true
+  bookStart:
+    any: true
+  Buttons_GetSelected:
+    any: true
+  Buttons_SelectDefault:
+    any: true
+  Callback_DialogOnExchangeBegin:
+    any: true
+  Callback_DialogOnExchangeEnd:
+    any: true
+  Callback_OnNavigate:
+    any: true
+  Callback_OnUseAgent:
+    any: true
+  ChoredMovement_IsActive:
+    any: true
+  ChoredMovement_Path:
+    any: true
+  ChoredMovement_SetJoystickDirection:
+    any: true
+  ChoredMovement_Start:
+    any: true
+  Clamp:
+    any: true
+  CloseUp_CanBackout:
+    any: true
+  CloseUp_Exit:
+    any: true
+  ControllerGetTime:
+    any: true
+  ControllerIsPlaying:
+    any: true
+  ControllerSetTimeScale:
+    any: true
+  ControllerWait:
+    any: true
+  CoverFlow_GetCenterPanel:
+    any: true
+  CrookedManLair_StartActionChoice:
+    any: true
+  Dialog_GetText:
+    any: true
+  DirectControl_IsMoving:
+    any: true
+  DlgEvaluateToNode:
+    any: true
+  DlgExchangeGetChore:
+    any: true
+  DlgGetCurPlaybackController:
+    any: true
+  DlgGetExchangeNodeTextIDs:
+    any: true
+  DlgIsObjVisible:
+    any: true
+  DlgObjectLeadsToUnplayedNode:
+    any: true
+  eModeAction:
+    any: true
+  eModeChoice:
+    any: true
+  eModeCloseUp:
+    any: true
+  eModeDialog:
+    any: true
+  eModeNavigate:
+    any: true
+  eModePaused:
+    any: true
+  eModeStruggle:
+    any: true
+  ForceInputMode:
+    any: true
+  Game_GetDialog:
+    any: true
+  Game_GetMode:
+    any: true
+  Game_GetPlayer:
+    any: true
+  Game_GetPopUpText:
+    any: true
+  Game_GetScene:
+    any: true
+  Game_GetUseNodeName:
+    any: true
+  GameDialog_OnButtonA:
+    any: true
+  GameDialog_OnDown:
+    any: true
+  GetPreferences:
+    any: true
+  Input_UseCursor:
+    any: true
+  InputMapperDeleteEvent:
+    any: true
+  InputMapperGetInput:
+    any: true
+  InputMapperGetNumEvents:
+    any: true
+  InputMapperIsActive:
+    any: true
+  InputMapperQueueEvent:
+    any: true
+  InRange:
+    any: true
+  Inventory_Refresh:
+    any: true
+  kExtentsMax:
+    any: true
+  kExtentsMin:
+    any: true
+  LogicGet:
+    any: true
+  MenuButton_OnMouseLDown:
+    any: true
+  MenuButton_OnMouseLUp:
+    any: true
+  Navigate_IsEnabled:
+    any: true
+  Navigate_OnButtonSouth:
+    any: true
+  Navigate_OnButtonUp:
+    any: true
+  PathAgentGetPathDistanceRemaining:
+    any: true
+  PathAgentGetUsePosition:
+    any: true
+  PathAgentGetWalkBoxes:
+    any: true
+  PathAgentIsPathing:
+    any: true
+  PathAgentSamplePath:
+    any: true
+  PathAgentStop:
+    any: true
+  PathAgentTo:
+    any: true
+  PlatformLaunchProcess:
+    any: true
+  Print:
+    any: true
+  PropertyCreate:
+    any: true
+  PropertyGetKeys:
+    any: true
+  PropertyHasGlobal:
+    any: true
+  PropertySet:
+    any: true
+  r:
+    any: true
+  RegisterSetDescription:
+    any: true
+  ResourceGetName:
+    any: true
+  Reticle_GetVerbs:
+    any: true
+  Reticle_IsCombatMode:
+    any: true
+  Reticle_IsSelectionEnabled:
+    any: true
+  Reticle_SelectAgent:
+    any: true
+  Reticle_SelectDirection:
+    any: true
+  Reticle_UpdateVerbs:
+    any: true
+  ReticleSelection_GetClosestAgent:
+    any: true
+  SavePrefs:
+    any: true
+  SceneGetAgents:
+    any: true
+  SceneGetCamera:
+    any: true
+  SceneIsActive:
+    any: true
+  SceneIsHidden:
+    any: true
+  SetTimeScale:
+    any: true
+  StreetChase_StartActionChoice:
+    any: true
+  Struggle_GetAllActive:
+    any: true
+  SubProject_GetCurrent:
+    any: true
+  Subtitle_GetCurrentID:
+    any: true
+  SubtitleGetAgentName:
+    any: true
+  SubtitleGetText:
+    any: true
+  TextGet:
+    any: true
+  ThreadStart:
+    any: true
+  Trigger_OnEnterDialog:
+    any: true
+  Trigger_SetDefaultTarget:
+    any: true
+  UIZ_GetScene:
+    any: true
+  Vector:
+    any: true
+  VectorDistance:
+    any: true
+  VectorDot:
+    any: true
+  VectorLength:
+    any: true
+  VectorSubtract:
+    any: true
+  VerticalList_GetCenterPanel:
+    any: true
+  WaitForNextFrame:
+    any: true
+  # In front of these stands something of our own.
+  ActionUI_Set:
+    any: true
+  ChorePlay:
+    any: true
+  ChorePlayAndWait:
+    any: true
+  GameDialog_OnRollOff:
+    any: true
+  GameDialog_OnRollOn:
+    any: true
+  GameDialog_SelectDefaultChoice:
+    any: true
+  Input_OnKeyboardEvent:
+    any: true
+  Input_OnMouseEvent:
+    any: true
+  Input_OnMouseMove:
+    any: true
+  InputPCIsVKeyPressed:
+    any: true
+  Range:
+    any: true
+  RangeClamp:
+    any: true
+  RangeCopy:
+    any: true
+  RangePrint:
+    any: true
+  RangeRandom:
+    any: true
+  RangeToString:
+    any: true
+  RangeWithin:
+    any: true
+  Sleep:
+    any: true
+  Subtitle_OnCreate:
+    any: true
+  WalkBoxesPosOnWalkBoxes:
+    any: true
+  # Not the game's: what we make ourselves, and Lua 5.2.
+  WolfAccess:
+    any: true
+  WolfBridge:
+    any: true
+  load:
+    args:
+      - type: string
+      - type: string
+        required: false
+      - type: string
+        required: false
+  table.pack:
+    args:
+      - type: "..."
+        required: false
+  table.unpack:
+    args:
+      - type: table
+      - type: number
+        required: false
+      - type: number
+        required: false

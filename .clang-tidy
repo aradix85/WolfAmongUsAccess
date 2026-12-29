@@ -1,0 +1,6 @@
+# Everything that looks for faults, without what is only a matter of taste or belongs to one maker's own rules.
+Checks: >
+  bugprone-*, clang-analyzer-*, concurrency-*, misc-*, modernize-*, performance-*, portability-*, readability-*,
+  -bugprone-easily-swappable-parameters, -modernize-use-trailing-return-type, -readability-identifier-length,
+  -misc-include-cleaner, -readability-uppercase-literal-suffix, -bugprone-suspicious-stringview-data-usage
+WarningsAsErrors: "*"

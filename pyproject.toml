@@ -1,0 +1,41 @@
+[project]
+name = "wolfaccess"
+version = "0.1.0"
+description = "The Wolf Among Us Remastered with NVDA: tests and tools of the mod"
+requires-python = ">=3.12"
+
+# lupa runs the mod's Lua in the tests. stylua and selene come from winget.
+[dependency-groups]
+dev = ["ruff", "mypy", "pytest", "pytest-cov", "pytest-xdist", "lupa"]
+
+[tool.ruff]
+line-length = 120
+src = ["tools", "tests"]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "B", "C4", "I", "UP", "SIM", "RUF"]
+ignore = ["SIM905"] # a list of names as one text reads better
+
+[tool.mypy]
+files = ["tools", "tests"]
+mypy_path = "tools:tests"
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["lupa.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tools", "tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["tools"]
+
+# No lowest number: coverage is there to find the branches without a test. What only a running game or Windows can do
+# stays open; that is seen in the game.
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

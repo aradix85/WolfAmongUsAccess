@@ -1,0 +1,11 @@
+downloads/
+__pycache__/
+play/
+public/
+release/
+mod/WolfAccess/nvda/WolfAccess.exe
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+rounds/

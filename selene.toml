@@ -1,0 +1,6 @@
+std = "game"
+exclude = ["mod/WolfAccess/descriptions.lua"] # a table of texts, one entry per piece of animation
+
+[lints]
+multiple_statements = "allow" # a short test and what follows from it read well on one line
+global_usage = "allow" # the game keeps its functions there, and which there are differs per Lua state
